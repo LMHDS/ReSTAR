@@ -1,0 +1,7 @@
+{
+  "name": "Hopper SM90 (H100/H200)",
+  "capability": [9, 0],
+  "environment": {"OSR_KERNEL_ARCH": "sm_90", "RIQ_CUDA_REGS": "160"},
+  "unsupported_methods": [],
+  "riq_execution": "fused SM90 history/current mainloop when eligible; shared Triton preparation otherwise"
+}

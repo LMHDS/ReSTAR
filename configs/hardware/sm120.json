@@ -1,0 +1,7 @@
+{
+  "name": "Blackwell SM120 (RTX PRO 6000)",
+  "capability": [12, 0],
+  "environment": {"OSR_KERNEL_ARCH": "sm_120", "OSR_SM120_EXACT_ENABLED": "1"},
+  "unsupported_methods": ["osr_fp8"],
+  "riq_execution": "fused Triton history decode/preparation and SM120 CuTe exact/pooled attention"
+}

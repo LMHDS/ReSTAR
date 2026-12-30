@@ -1,0 +1,5 @@
+# Add to the SM90 environment. These are the versions used for integration tests.
+diffusers==0.39.0
+accelerate==1.14.0
+ftfy
+regex

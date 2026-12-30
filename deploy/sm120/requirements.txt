@@ -1,0 +1,8 @@
+# The Torch 2.11.0 / CUDA 12.8 base is installed by setup.sh.
+numpy==1.26.4
+transformers==4.33.2
+huggingface-hub>=0.30,<1
+nvidia-cutlass-dsl==4.6.1
+cuda-bindings==12.9.4
+flashinfer-python==0.6.15.post1
+triton==3.6.0

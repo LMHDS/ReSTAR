@@ -1,0 +1,136 @@
+{
+  "version": 1,
+  "name": "restar-osr-b64-s27-s29-history-current-sparse",
+  "block_size": 64,
+  "pattern_granularity": 1,
+  "dense_fallback_layers": [],
+  "dense_history_max_blocks": 0,
+  "selector_rows_per_block": 8,
+  "max_density_ratio": 1.6,
+  "clips": {
+    "first": {
+      "12": {
+        "history": {
+          "backend": "sparse",
+          "density": 0.3
+        },
+        "current": {
+          "backend": "sparse",
+          "density": 0.3
+        }
+      },
+      "13": {
+        "history": {
+          "backend": "sparse",
+          "density": 0.2
+        },
+        "current": {
+          "backend": "sparse",
+          "density": 0.2
+        }
+      },
+      "14": {
+        "history": {
+          "backend": "sparse",
+          "density": 0.2
+        },
+        "current": {
+          "backend": "sparse",
+          "density": 0.2
+        }
+      }
+    },
+    "later": {
+      "11": {
+        "history": {
+          "backend": "sparse",
+          "density": 0.3
+        }
+      },
+      "12": {
+        "history": {
+          "backend": "sparse",
+          "density": 0.3
+        },
+        "current": {
+          "backend": "sparse",
+          "density": 0.3
+        }
+      },
+      "13": {
+        "history": {
+          "backend": "sparse",
+          "density": 0.2
+        },
+        "current": {
+          "backend": "sparse",
+          "density": 0.2
+        }
+      },
+      "14": {
+        "history": {
+          "backend": "sparse",
+          "density": 0.2
+        },
+        "current": {
+          "backend": "sparse",
+          "density": 0.2
+        }
+      },
+      "2": {
+        "history": {
+          "backend": "sparse",
+          "density": 0.3
+        }
+      },
+      "3": {
+        "history": {
+          "backend": "sparse",
+          "density": 0.3
+        }
+      },
+      "4": {
+        "history": {
+          "backend": "sparse",
+          "density": 0.3
+        }
+      },
+      "5": {
+        "history": {
+          "backend": "sparse",
+          "density": 0.3
+        }
+      },
+      "6": {
+        "history": {
+          "backend": "sparse",
+          "density": 0.3
+        }
+      },
+      "7": {
+        "history": {
+          "backend": "sparse",
+          "density": 0.3
+        }
+      },
+      "8": {
+        "history": {
+          "backend": "sparse",
+          "density": 0.3
+        }
+      },
+      "9": {
+        "history": {
+          "backend": "sparse",
+          "density": 0.3
+        }
+      },
+      "10": {
+        "history": {
+          "backend": "sparse",
+          "density": 0.3
+        }
+      }
+    }
+  }
+}

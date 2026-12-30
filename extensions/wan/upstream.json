@@ -1,0 +1,12 @@
+{
+  "url": "https://github.com/Wan-Video/Wan2.2.git",
+  "commit": "1ea34ff48f87168174e12956e200b1d908b1c5ff",
+  "python_paths": [
+    "."
+  ],
+  "required_files": [
+    "wan/modules/model.py",
+    "wan/text2video.py"
+  ],
+  "weights_repo": "Wan-AI/Wan2.2-T2V-A14B"
+}

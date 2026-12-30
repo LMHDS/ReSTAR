@@ -1,0 +1,27 @@
+torch
+numpy
+Pillow
+easydict
+typed-argument-parser
+kornia
+gputil
+colorama
+omegaconf
+pandas
+timm==0.9.6
+decord
+transformers
+pytz
+imageio
+einops
+opencv-python
+imageio-ffmpeg
+beartype
+fairscale
+pytest
+# GPU-specific dependencies: see README.md and deploy/*/requirements.txt
+torchvision
+huggingface-hub
+safetensors
+sentencepiece
+protobuf

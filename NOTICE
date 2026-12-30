@@ -1,0 +1,45 @@
+ReSTAR
+Efficient Residual-Centric Inference for Spacetime Autoregressive Video Generation
+
+Original ReSTAR code is licensed under the Apache License, Version 2.0.
+The following attributions apply to the indicated upstream components.
+See THIRD_PARTY_NOTICES.md for source locations and license texts.
+
+InfinityStar
+Copyright (c) 2025 FoundationVision
+
+Sol-Attention (NVlabs/Sana, Sol-Engine)
+Copyright 2024 Nvidia
+
+FlashAttention
+Copyright (c) 2022, the respective contributors, as shown by the AUTHORS file.
+All rights reserved.
+Additional contributor notices appear in the kernel source files.
+
+OpenAI guided-diffusion
+Copyright (c) 2021 OpenAI
+
+Hugging Face Transformers
+Copyright 2018- The Hugging Face team. All rights reserved.
+Copyright 2022 EleutherAI and the HuggingFace Inc. team. All rights reserved.
+
+NVIDIA cuDNN Frontend
+The following is the upstream NOTICE for cuDNN Frontend, reproduced verbatim.
+Its file references refer to the upstream project at revision
+74785165de2da954a2c879a5e3e6f95411c2292d.
+
+cudnn-frontend
+Copyright (c) 2020-2026 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+
+This product includes software developed at NVIDIA CORPORATION
+(https://www.nvidia.com/).
+
+This product is distributed primarily under the Apache License, Version 2.0
+(see LICENSE.txt). A subset of files remain under the MIT License (see
+LICENSE-MIT.txt); each file declares its license via an SPDX
+`SPDX-License-Identifier:` tag. See LICENSING.md for the full list of
+MIT-licensed files and the rationale.
+
+This product also bundles, derives from, or fetches at build time third-party
+open source software. See THIRD_PARTY_LICENSES.txt for the complete list of
+attributions and license texts.

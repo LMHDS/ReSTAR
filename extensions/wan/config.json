@@ -1,0 +1,19 @@
+{
+  "architectures": [
+    "sm90"
+  ],
+  "model": "Wan2.2-T2V-A14B",
+  "tau": 0.34430920764383344,
+  "tau_scope": "480p/81-frame matched-density pilot; not a universal 23% density guarantee",
+  "width": 832,
+  "height": 480,
+  "frames": 81,
+  "steps": 40,
+  "shift": 12.0,
+  "guidance_scale": [
+    3.0,
+    4.0
+  ],
+  "block_size": 64,
+  "source_count": 1
+}

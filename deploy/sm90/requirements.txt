@@ -1,0 +1,7 @@
+# The Torch 2.5.1 / CUDA 12.4 base and Triton 3.6 overlay are installed by setup.sh.
+numpy==1.26.4
+transformers==4.51.3
+huggingface-hub>=0.30,<1
+nvidia-cutlass-dsl==4.6.0
+cuda-bindings==13.3.1
+flashinfer-python==0.6.14
